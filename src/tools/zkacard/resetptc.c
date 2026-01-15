@@ -92,7 +92,7 @@ int EnterPinWithPinInfo(LC_CARD *hcard,
                                  LC_PinInfo_GetId(pi),
                                  &maxErrors,
                                  &currentErrors);
-        printf("PIN verification succesfull\n");
+        printf("PIN verification successful\n");
         printf("Maximum number of tries:   %d\n", maxErrors);
         printf("Remaining number of tries: %d\n", currentErrors);
         return 0;
@@ -109,7 +109,7 @@ int EnterPinWithPinInfo(LC_CARD *hcard,
           printf("PIN verification failed. 2 tries left.\n");
           return GWEN_ERROR_BAD_PIN_2_LEFT;
         default:   /* unknown error */
-          printf("Unkown error...\n");
+          printf("Unknown error...\n");
           return GWEN_ERROR_BAD_PIN;
         } // switch
       }
@@ -137,7 +137,7 @@ int EnterPinWithPinInfo(LC_CARD *hcard,
             printf("PIN verification failed. 2 tries left.\n");
             return GWEN_ERROR_BAD_PIN_2_LEFT;
           default:   /* unknown count */
-            printf("Unkown error...\n");
+            printf("Unknown error...\n");
             return GWEN_ERROR_BAD_PIN;
           } // switch
         }
@@ -152,7 +152,7 @@ int EnterPinWithPinInfo(LC_CARD *hcard,
                                LC_PinInfo_GetId(pi),
                                &maxErrors,
                                &currentErrors);
-      printf("PIN verification succesfull\n");
+      printf("PIN verification successful\n");
       printf("Maximum number of tries:   %d\n", maxErrors);
       printf("Remaining number of tries: %d\n", currentErrors);
       return 0;

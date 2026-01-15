@@ -576,13 +576,13 @@ AC_CHECK_PROG(XGETTEXT,xgettext,xgettext, missing)
 MAKE_I18N_FILES="yes"
 if test "$XGETTEXT" = "missing"; then
   MAKE_I18N_FILES="no"
-  AC_MSG_WARN([xgettext is missing. Locale suport is disabled.])
+  AC_MSG_WARN([xgettext is missing. Locale support is disabled.])
 fi
 
 AC_PATH_PROG([MSGFMT], [msgfmt], [missing])
 if test "$MSGFMT" = "missing"; then
   MAKE_I18N_FILES="no"
-  AC_MSG_WARN([msgfmt is missing. Locale suport is disabled.])
+  AC_MSG_WARN([msgfmt is missing. Locale support is disabled.])
 fi
 
 AC_SUBST(MAKE_I18N_FILES)

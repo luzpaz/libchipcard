@@ -104,11 +104,11 @@ int main(int argc, char **argv)
    */
   LC_Client_ReleaseCard(cl, card);
 
-  /* Release all ressources assiciated with the given card.
+  /* Release all resources associated with the given card.
    */
   LC_Card_free(card);
 
-  /* Release all ressources associated with Libchipcard.
+  /* Release all resources associated with Libchipcard.
    * You should always do this at the end of your program to prevent
    * memory leaks.
    */

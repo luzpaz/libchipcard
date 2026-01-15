@@ -158,7 +158,7 @@
                 <response type="success">
                     <ELEM name="status" type="byte" size="1" >
               <DESCR>
-                Left nibble : maxmimum number of errors
+                Left nibble : maximum number of errors
                 Right nibble: current number of errors
               </DESCR>
             </ELEM>

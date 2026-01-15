@@ -39,7 +39,7 @@ int LC_MemoryCard_ExtendCard(LC_CARD *card);
 /**
  * Unextend a card object which has previously been extended using
  * @ref LC_MemoryCard_ExtendCard. This functions releases all
- * memory-card-related ressources.
+ * memory-card-related resources.
  */
 CHIPCARD_API
 int LC_MemoryCard_UnextendCard(LC_CARD *card);

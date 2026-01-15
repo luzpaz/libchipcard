@@ -43,7 +43,7 @@ CHIPCARD_API int LC_EgkCard_ExtendCard(LC_CARD *card);
 /**
  * Unextend a card object which has previously been extended using
  * @ref LC_EgkCard_ExtendCard. This functions releases all EGK-related
- * ressources.
+ * resources.
  * This function internally calls @ref LC_ProcessorCard_UnextendCard.
  */
 CHIPCARD_API int LC_EgkCard_UnextendCard(LC_CARD *card);

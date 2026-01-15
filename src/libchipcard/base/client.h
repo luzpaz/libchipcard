@@ -69,7 +69,7 @@ extern "C" {
 CHIPCARD_API LC_CLIENT *LC_Client_new(const char *programName, const char *programVersion);
 
 /**
- * Release all ressources associated with Libchipcard3. This must be called
+ * Release all resources associated with Libchipcard3. This must be called
  * at the end of the application to avoid memory leaks.
  */
 CHIPCARD_API void LC_Client_free(LC_CLIENT *cl);

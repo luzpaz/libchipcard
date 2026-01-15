@@ -202,7 +202,7 @@ rm -f conf.winpath
 
 AC_DEFUN([ACX_WINDOWS_PATHS],[
 dnl IN: 
-dnl   - AC_CANONICAL_SYSTEM muste be called before
+dnl   - AC_CANONICAL_SYSTEM must be called before
 dnl OUT:
 dnl   Variables (subst):
 dnl     WIN_PATH_HOME          : path and name of the Windoze home folder

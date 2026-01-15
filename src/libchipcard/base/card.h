@@ -74,7 +74,7 @@ GWEN_LIST2_FUNCTION_LIB_DEFS(LC_CARD, LC_Card, CHIPCARD_API)
 /*@{*/
 
 /**
- * Release all ressources associated with the given card. You @b must call
+ * Release all resources associated with the given card. You @b must call
  * this function in order to avoid memory leaks.
  */
 CHIPCARD_API void LC_Card_free(LC_CARD *cd);

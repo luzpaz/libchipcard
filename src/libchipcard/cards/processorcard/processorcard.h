@@ -37,7 +37,7 @@ int LC_ProcessorCard_ExtendCard(LC_CARD *card);
 /**
  * Unextend a card object which has previously been extended using
  * @ref LC_ProcessorCard_ExtendCard. This functions releases all
- * processor-card-related ressources.
+ * processor-card-related resources.
  */
 CHIPCARD_API
 int LC_ProcessorCard_UnextendCard(LC_CARD *card);

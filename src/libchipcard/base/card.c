@@ -35,7 +35,7 @@
 # define FEATURE_IFD_PIN_PROP      0x0A /* Gemplus Proposal */
 # define FEATURE_ABORT             0x0B /* SCM Proposal */
 
-/* Set structure elements aligment on bytes
+/* Set structure elements alignment on bytes
  * http://gcc.gnu.org/onlinedocs/gcc/Structure_002dPacking-Pragmas.html */
 #pragma pack(push, 1)
 
@@ -65,7 +65,7 @@ typedef struct {
 # define FEATURE_IFD_PIN_PROP      0x0A /* Gemplus Proposal */
 # define FEATURE_ABORT             0x0B /* SCM Proposal */
 
-/* Set structure elements aligment on bytes
+/* Set structure elements alignment on bytes
  * http://gcc.gnu.org/onlinedocs/gcc/Structure_002dPacking-Pragmas.html */
 #ifdef __APPLE__
 #pragma pack(1)

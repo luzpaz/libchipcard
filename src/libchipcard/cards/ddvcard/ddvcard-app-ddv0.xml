@@ -141,7 +141,7 @@
                1: FPIN1
                2: FPIN2
                3-B: RFU
-               C: fill rigth with binary 1
+               C: fill right with binary 1
                D: encrypted FPIN0
                E-F: for private use
               Right nibble:
@@ -175,7 +175,7 @@
                1: FPIN1
                2: FPIN2
                3-B: RFU
-               C: fill rigth with binary 1
+               C: fill right with binary 1
                D: encrypted FPIN0
                E-F: for private use
               Right nibble:

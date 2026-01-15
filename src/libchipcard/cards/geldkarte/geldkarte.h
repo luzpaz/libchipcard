@@ -41,7 +41,7 @@ CHIPCARD_API int LC_GeldKarte_ExtendCard(LC_CARD *card);
 /**
  * Unextend a card object which has previously been extended using
  * @ref LC_GeldKarte_ExtendCard. This functions releases all GeldKarte-related
- * ressources.
+ * resources.
  * This function internally calls @ref LC_ProcessorCard_UnextendCard.
  */
 CHIPCARD_API int LC_GeldKarte_UnextendCard(LC_CARD *card);

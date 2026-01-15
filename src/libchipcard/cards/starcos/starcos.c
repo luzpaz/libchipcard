@@ -923,7 +923,7 @@ int LC_Starcos_WritePublicKey(LC_CARD *card, int kid,
 
   LC_Card_SetLastResult(card, 0, 0, 0, 0);
 
-  /* plausability check */
+  /* plausibility check */
   if (kid<0x91 || kid>0x9a) {
     DBG_ERROR(LC_LOGDOMAIN,
               "Bad key id for writing (allowed: 0x91 <= x <= 0x9a, is:%02x)",
@@ -1060,7 +1060,7 @@ int LC_Starcos_ReadPublicKey(LC_CARD *card, int kid,
 
   LC_Card_SetLastResult(card, 0, 0, 0, 0);
 
-  /* plausability check */
+  /* plausibility check */
   if (!(
         (kid>=0x81 && kid<=0x8a) ||
         (kid>=0x91 && kid<=0x9a) ||

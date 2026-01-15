@@ -541,7 +541,7 @@ int main(int argc, char **argv)
   unsigned char *pHHDSrc;
 
 
-  /* Comand for Tan and ATC for card sync Command*/
+  /* Command for Tan and ATC for card sync Command*/
   unsigned char HHD_CommandSync[] = { 0, 0, 0, 0, 1, 0, 0, 4, /* Prefix*/
                                       3, 1, 8, 0x3A /* Generator Code*/
                                     };

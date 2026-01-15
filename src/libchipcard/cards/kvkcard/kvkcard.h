@@ -51,7 +51,7 @@ int LC_KVKCard_ExtendCard(LC_CARD *card);
 /**
  * Unextend a card object which has previously been extended using
  * @ref LC_KVKCard_ExtendCard. This functions releases all KVK-related
- * ressources.
+ * resources.
  * This function internally calls @ref LC_MemoryCard_UnextendCard.
  */
 CHIPCARD_API

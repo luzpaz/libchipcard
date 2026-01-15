@@ -698,7 +698,7 @@
       <command name="IsoManageSE" >
         <DESCR>
           This command selects the public key, the private key and 
-          the algorith to be used for padding/hashing.
+          the algorithm to be used for padding/hashing.
         </DESCR>
         <send>
                 <APDU >

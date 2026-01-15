@@ -45,7 +45,7 @@ CHIPCARD_API int LC_DDVCard_ExtendCard(LC_CARD *card);
 /**
  * Unextend a card object which has previously been extended using
  * @ref LC_DDVCard_ExtendCard. This functions releases all DDV-related
- * ressources.
+ * resources.
  * This function internally calls @ref LC_ProcessorCard_UnextendCard.
  */
 CHIPCARD_API int LC_DDVCard_UnextendCard(LC_CARD *card);

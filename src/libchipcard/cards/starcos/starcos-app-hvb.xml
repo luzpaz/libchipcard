@@ -553,7 +553,7 @@
                         1       buffer for old EN key: in use
                         0       buffer for old EN key: free
                           x x x max number of entries (1-5)
-            The maxmimum number of accounts can be derived from this:
+            The maximum number of accounts can be derived from this:
             (max number of entries-2)/4
           </DESCR>
         </ELEM>

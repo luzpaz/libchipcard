@@ -112,7 +112,7 @@ This is a bugfix release.
 ===========================================================================
 
 This release is now licensed under the LGPL. The CryptToken plugin for
-DDV cards now implementes more virtual functions. Some bugs have been
+DDV cards now implements more virtual functions. Some bugs have been
 fixed.
 
 
@@ -161,7 +161,7 @@ Linux kernels. This release needs Gwenhywfar 2.9.2beta.
                  Libchipcard 3.9.1beta (2007/05/14)
 ===========================================================================
 
-This release adds support for the latest Cyberjack device. All refrences to
+This release adds support for the latest Cyberjack device. All references to
 Libchipcard3 have been renamed to simply Libchipcard (without a number). This
 also affects the configuration files and paths, so you will have to move your
 configuration files!
@@ -174,7 +174,7 @@ configuration files!
 This release fixes the problems with some IFD drivers which results from
 incorrect definitions of DWORD in libpcsclite. IFD drivers are now also
 found on SuSE systems. The driver description file for O2Micro has been fixed.
-WARNING: This version uses different paths for configuation files!!
+WARNING: This version uses different paths for configuration files!!
 As of 3.9.0 Libchipcard no longer bears the major version number in its name
 or configuration files and paths.
 
